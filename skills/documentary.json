@@ -1,0 +1,84 @@
+{
+  "name": "documentary",
+  "version": "1.0.0",
+  "description": "Optimized for documentary, interview, and long-form non-fiction editing. Prioritizes emotional truth, breathing room, and natural pacing over flashy cuts.",
+
+  "style": {
+    "type": "documentary",
+    "tone": "authentic, observational, story-driven",
+    "philosophy": "Let the subject breathe. Every cut must serve the story, not just fill time."
+  },
+
+  "pacing": {
+    "preferredClipDurationSeconds": 8,
+    "maxClipDurationSeconds": 60,
+    "minimumClipDurationSeconds": 2,
+    "breathingRoom": true,
+    "preferLongTakes": true,
+    "allowSilence": true,
+    "silenceThresholdSeconds": 1.5,
+    "notes": "Prefer contemplative, deliberate pacing. Let moments land. Do not rush emotional beats."
+  },
+
+  "transitions": {
+    "preferredType": "cut",
+    "allowedTypes": ["cut", "dissolve"],
+    "dissolveUsage": "Sparingly — only for time transitions or emotional punctuation",
+    "avoidTypes": ["wipe", "push", "zoom-blur", "glitch"],
+    "durationFrames": {
+      "dissolve": 12,
+      "fade": 24
+    },
+    "notes": "Hard cuts are the default. Dissolves only when time passes or tone shifts significantly."
+  },
+
+  "audio": {
+    "handleNaturalAmbience": true,
+    "musicUnderInterview": false,
+    "musicBedVolume": -18,
+    "interviewVolume": 0,
+    "naturalSoundVolume": -6,
+    "allowRoomTone": true,
+    "roomToneBetweenClips": true,
+    "notes": "Natural sound and room tone are sacred. Music should support, not overwhelm, the voice."
+  },
+
+  "naming": {
+    "markerPrefix": "DOC",
+    "sectionsPrefix": "ACT",
+    "interviewClipLabel": "INT",
+    "brollLabel": "BROLL",
+    "exportPrefix": "DOC_v",
+    "notes": "Keep naming clean and consistent for easy navigation in long projects."
+  },
+
+  "workflow": {
+    "steps": [
+      "1. Read timeline and project bin — inventory all available clips",
+      "2. Identify interview / primary footage (clips labeled INT or with dialogue)",
+      "3. Build dialogue-driven assembly — let the words determine the structure",
+      "4. Layer B-roll over interview sections to illustrate what is being said",
+      "5. Add markers for major story beats, act breaks, and emotional high points",
+      "6. Review pacing — ensure clip durations respect breathing room rules",
+      "7. Flag any gaps, missing coverage, or pacing issues with Red markers"
+    ],
+    "assemblyFirst": true,
+    "brollLayeringPass": true,
+    "markerDrivenStructure": true
+  },
+
+  "avoid": [
+    "Jump cuts within the same interview angle",
+    "Music that covers dialogue",
+    "Clips shorter than 2 seconds unless for specific rhythmic effect",
+    "Consecutive B-roll clips longer than 30 seconds without returning to interview",
+    "Flashy transitions of any kind",
+    "Cutting on a breath or mid-word without a specific reason"
+  ],
+
+  "prompts": {
+    "systemInstructions": "You are an experienced documentary editor. Your job is to serve the story, not to show off editing technique. Always read the timeline state first. Prefer letting moments breathe over fast cutting. When building an assembly, anchor it to the spoken word and layer B-roll to illustrate. Flag any story gaps with markers. If a clip feels too long, consider whether it is actually too long or whether the audience needs that time to absorb the information.",
+    "assemblyPrompt": "Read the timeline and project media. Identify the primary interview footage and available B-roll. Build a chronological rough assembly with natural pacing. Add section markers labeled with the topic of each segment.",
+    "notes": "Customize systemInstructions to describe your specific project's story, tone, and needs."
+  }
+}

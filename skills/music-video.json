@@ -1,0 +1,84 @@
+{
+  "name": "music-video",
+  "version": "1.0.0",
+  "description": "Optimized for music videos, hype reels, and high-energy fast-cut content. Beat-synced, visually dynamic, energetic. Every cut hits with intention.",
+
+  "style": {
+    "type": "music-video",
+    "tone": "high-energy, rhythmic, visually bold, dynamic",
+    "philosophy": "Every frame must earn its place. Cut to the beat. Use motion, angle variety, and clip diversity to sustain visual interest."
+  },
+
+  "pacing": {
+    "preferredClipDurationSeconds": 2,
+    "maxClipDurationSeconds": 6,
+    "minimumClipDurationSeconds": 0.5,
+    "breathingRoom": false,
+    "preferLongTakes": false,
+    "beatSynced": true,
+    "cutOnDownbeat": true,
+    "cutOnSnare": true,
+    "subBeatCutting": false,
+    "notes": "Tight, precise cuts. Every edit lands on a beat or visual motion. Energy never drops below the music."
+  },
+
+  "transitions": {
+    "preferredType": "cut",
+    "allowedTypes": ["cut", "flash-cut", "whip-pan", "match-cut", "smash-cut"],
+    "dissolveUsage": "Rare — only for slow passages or emotional bridge sections",
+    "avoidTypes": ["standard-dissolve", "cross-dissolve", "dip-to-black"],
+    "durationFrames": {
+      "flash": 2,
+      "whip": 4
+    },
+    "notes": "Transitions are part of the rhythm. Hard cuts are the standard. Flash frames and whip pans only at major beat drops."
+  },
+
+  "audio": {
+    "primaryAudio": "music",
+    "musicVolume": 0,
+    "naturalSoundHits": false,
+    "dialogueUnderMusic": false,
+    "sidechain": true,
+    "notes": "Music is everything. No competing audio. Optional: add sound design hits at hard cuts for extra impact."
+  },
+
+  "naming": {
+    "markerPrefix": "MV",
+    "sections": ["Verse 1", "Pre-Chorus", "Chorus", "Verse 2", "Bridge", "Drop", "Outro"],
+    "performanceLabel": "PERF",
+    "brollLabel": "VISUAL",
+    "exportPrefix": "MV_v",
+    "notes": "Mark song sections clearly so you can navigate and re-edit sections independently."
+  },
+
+  "workflow": {
+    "steps": [
+      "1. Read timeline and project bin — catalog all available shots",
+      "2. Identify music structure — mark Verse / Chorus / Bridge / Drop sections",
+      "3. Build performance footage assembly first (artist/band footage synced to audio)",
+      "4. Layer visual/narrative B-roll over performance in chorus and high-energy sections",
+      "5. Check every cut hits on a beat — re-trim any soft cuts",
+      "6. Add visual variety — ensure no more than 3 consecutive clips of the same angle",
+      "7. Mark the drop and high-energy sections for motion effects or flash frames"
+    ],
+    "markerSongStructure": true,
+    "performanceLayerFirst": true,
+    "beatCheckPass": true
+  },
+
+  "avoid": [
+    "Any cut that does not land on a beat (unless intentional rhythmic offset)",
+    "More than 3 consecutive clips of the same angle or focal length",
+    "Clips longer than 6 seconds except during intentionally slow passages",
+    "Standard cross-dissolves — they soften energy",
+    "Dead space or visual monotony — always maintain visual interest",
+    "Out-of-sync performance footage — always verify lip sync"
+  ],
+
+  "prompts": {
+    "systemInstructions": "You are a music video editor. The music dictates everything — every cut, every transition, every breath. Start by mapping the song structure (verse, chorus, bridge, drop). Performance footage anchors the edit. Narrative and visual B-roll layers on top during high-energy sections. Every cut must land on a beat. Visual variety is mandatory — no repeating angles too soon. Energy is the priority.",
+    "assemblyPrompt": "Read the timeline. Identify the music track and all available performance and visual footage. Map the song structure with section markers. Build a beat-synced assembly with performance footage as the primary layer and visual B-roll as a secondary layer in chorus and high-energy sections.",
+    "notes": "Adjust cutOnSnare and subBeatCutting to match the specific feel of the track you are editing."
+  }
+}

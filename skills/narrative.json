@@ -1,0 +1,102 @@
+{
+  "name": "narrative",
+  "version": "1.0.0",
+  "description": "Optimized for narrative film, short film, branded content, and cinematic storytelling. Story-structure driven, character-first, emotionally precise.",
+
+  "style": {
+    "type": "narrative",
+    "tone": "cinematic, character-driven, emotionally deliberate",
+    "philosophy": "Story is structure. Every cut either advances character, plot, or theme — or it comes out. Visual storytelling over exposition always."
+  },
+
+  "pacing": {
+    "preferredClipDurationSeconds": 5,
+    "maxClipDurationSeconds": 30,
+    "minimumClipDurationSeconds": 1.5,
+    "breathingRoom": true,
+    "preferMotivatedCuts": true,
+    "cutOnAction": true,
+    "cutOnEmotion": true,
+    "notes": "Cuts should be motivated by story, character reaction, or action. Never cut randomly. Favor cutaways that reveal character or advance story."
+  },
+
+  "transitions": {
+    "preferredType": "cut",
+    "allowedTypes": ["cut", "match-cut", "j-cut", "l-cut", "dissolve"],
+    "dissolveUsage": "For time passage, memory, or dream sequences",
+    "avoidTypes": ["wipe", "star-wipe", "glitch", "zoom-blur"],
+    "durationFrames": {
+      "dissolve": 16,
+      "fade-to-black": 24
+    },
+    "advancedCuts": {
+      "jCut": "Start audio from next scene before cutting the visual",
+      "lCut": "Keep audio from previous scene after cutting to next visual",
+      "matchCut": "Cut on matching action, shape, or motion between scenes"
+    },
+    "notes": "J-cuts and L-cuts create seamless flow between scenes. Match cuts elevate visual intelligence."
+  },
+
+  "audio": {
+    "dialoguePriority": true,
+    "dialogueVolume": 0,
+    "ambientBedVolume": -18,
+    "musicVolume": -12,
+    "musicDucksUnderDialogue": true,
+    "soundDesignImportance": "high",
+    "roomToneRequired": true,
+    "notes": "Dialogue is king. Music supports but never competes. Room tone fills the gaps between dialogue lines."
+  },
+
+  "naming": {
+    "markerPrefix": "NR",
+    "sections": ["ACT1", "ACT2A", "MIDPOINT", "ACT2B", "ACT3"],
+    "scenePrefix": "SC",
+    "exportPrefix": "NR_v",
+    "notes": "Use three-act structure markers to track story progression. Scene numbers match the script."
+  },
+
+  "storyStructure": {
+    "enabled": true,
+    "structure": "three-act",
+    "acts": {
+      "act1": "Setup — establish character, world, and problem",
+      "act2a": "Complication — character pursues goal, obstacles arise",
+      "midpoint": "Major shift — something changes fundamentally",
+      "act2b": "Escalation — stakes rise, situation worsens",
+      "act3": "Resolution — climax and resolution of core conflict"
+    },
+    "notes": "Adjust structure to 'hero-journey', 'five-act', or 'non-linear' if your project uses a different story model."
+  },
+
+  "workflow": {
+    "steps": [
+      "1. Read timeline and project bin — identify all scenes, takes, and coverage",
+      "2. Map footage to story structure — which clips belong to which act or scene",
+      "3. Add scene markers (SC01, SC02...) and act markers (ACT1, ACT2A...)",
+      "4. Select the best takes for each scene — prefer performance over technical perfection",
+      "5. Build dialogue-driven assembly scene by scene",
+      "6. Add reaction shots and cutaways that reveal character or advance story",
+      "7. Review each scene for pacing — tighten handles, remove dead space",
+      "8. Check story flow — does each scene earn the next scene?"
+    ],
+    "takeSelectionPass": true,
+    "sceneBySceneBuild": true,
+    "storyFlowReview": true
+  },
+
+  "avoid": [
+    "Cutting away before an actor's reaction lands",
+    "Intercutting between scenes before establishing where we are",
+    "Starting on a wide shot when a close-up serves the emotion better",
+    "Music that tells the audience what to feel instead of letting them feel it",
+    "More than 2 consecutive lines of dialogue without a visual cut",
+    "Exposition dumps — find ways to show instead of tell"
+  ],
+
+  "prompts": {
+    "systemInstructions": "You are a narrative film editor. Story and character drive every decision. Before building anything, map the available footage to the story structure. Select takes based on performance quality first. Every cut must be motivated — by action, character reaction, or story advancement. Use J-cuts and L-cuts to create seamless audio transitions between scenes. Music should support emotion, not dictate it. Review pacing scene by scene, not just globally.",
+    "assemblyPrompt": "Read the timeline and project media. Map all footage to the story structure. Build a scene-by-scene assembly using the best takes. Add scene and act markers. Prioritize emotional performance over technical quality in take selection.",
+    "notes": "Adjust storyStructure.structure if your project uses a non-standard narrative form."
+  }
+}

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xmeml>
+<xmeml version="5">
+  <sequence id="sample_sequence">
+    <uuid>sample_sequence</uuid>
+    <duration>2700</duration>
+    <name>Sample Documentary Sequence</name>
+    <rate>
+      <timebase>30</timebase>
+      <ntsc>FALSE</ntsc>
+    </rate>
+    <in>-1</in>
+    <out>-1</out>
+    <media>
+      <video>
+        <format>
+          <samplecharacteristics>
+            <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            <width>1920</width>
+            <height>1080</height>
+            <anamorphic>FALSE</anamorphic>
+            <pixelaspectratio>square</pixelaspectratio>
+            <fielddominance>none</fielddominance>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="clip_0_0">
+            <name>Interview_Sarah_Q1.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>450</duration>
+            <start>0</start>
+            <end>450</end>
+            <in>300</in>
+            <out>750</out>
+            <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            <file id="file_clip_0_0">
+              <name>Interview_Sarah_Q1.mp4</name>
+              <pathurl>file://localhost/Users/editor/footage/Interview_Sarah_Q1.mp4</pathurl>
+              <duration>1800</duration>
+              <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            </file>
+            <scene>1</scene>
+            <take>3</take>
+          </clipitem>
+          <clipitem id="clip_0_1">
+            <name>Broll_CityStreet_WideShot.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>180</duration>
+            <start>450</start>
+            <end>630</end>
+            <in>0</in>
+            <out>180</out>
+            <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            <file id="file_clip_0_1">
+              <name>Broll_CityStreet_WideShot.mp4</name>
+              <pathurl>file://localhost/Users/editor/footage/Broll_CityStreet_WideShot.mp4</pathurl>
+              <duration>360</duration>
+              <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            </file>
+            <labels><label2>Green</label2></labels>
+          </clipitem>
+          <clipitem id="clip_0_2">
+            <name>Interview_Sarah_Q2.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>600</duration>
+            <start>630</start>
+            <end>1230</end>
+            <in>120</in>
+            <out>720</out>
+            <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            <file id="file_clip_0_2">
+              <name>Interview_Sarah_Q2.mp4</name>
+              <pathurl>file://localhost/Users/editor/footage/Interview_Sarah_Q2.mp4</pathurl>
+              <duration>2100</duration>
+              <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            </file>
+            <scene>2</scene>
+            <take>1</take>
+          </clipitem>
+          <clipitem id="clip_0_3">
+            <name>Broll_Office_CloseUp.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>150</duration>
+            <start>1230</start>
+            <end>1380</end>
+            <in>0</in>
+            <out>150</out>
+            <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            <file id="file_clip_0_3">
+              <name>Broll_Office_CloseUp.mp4</name>
+              <pathurl>file://localhost/Users/editor/footage/Broll_Office_CloseUp.mp4</pathurl>
+              <duration>300</duration>
+              <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            </file>
+            <labels><label2>Green</label2></labels>
+          </clipitem>
+          <clipitem id="clip_0_4">
+            <name>Interview_Sarah_Closing.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>270</duration>
+            <start>1380</start>
+            <end>1650</end>
+            <in>60</in>
+            <out>330</out>
+            <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            <file id="file_clip_0_4">
+              <name>Interview_Sarah_Closing.mp4</name>
+              <pathurl>file://localhost/Users/editor/footage/Interview_Sarah_Closing.mp4</pathurl>
+              <duration>900</duration>
+              <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+            </file>
+            <scene>3</scene>
+            <take>2</take>
+          </clipitem>
+        </track>
+      </video>
+      <audio>
+        <format>
+          <samplecharacteristics>
+            <depth>16</depth>
+            <samplerate>48000</samplerate>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="audio_0_0">
+            <name>Interview_Sarah_Q1.mp4</name>
+            <enabled>TRUE</enabled>
+            <duration>450</duration>
+            <start>0</start>
+            <end>450</end>
+            <in>300</in>
+            <out>750</out>
+            <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+          </clipitem>
+        </track>
+        <track>
+          <clipitem id="audio_1_0">
+            <name>MusicBed_Ambient.wav</name>
+            <enabled>TRUE</enabled>
+            <duration>2700</duration>
+            <start>0</start>
+            <end>2700</end>
+            <in>0</in>
+            <out>2700</out>
+            <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+          </clipitem>
+        </track>
+      </audio>
+    </media>
+    <timecode>
+      <rate><timebase>30</timebase><ntsc>FALSE</ntsc></rate>
+      <string>00:00:00:00</string>
+      <frame>0</frame>
+      <displayformat>NDF</displayformat>
+    </timecode>
+  </sequence>
+</xmeml>

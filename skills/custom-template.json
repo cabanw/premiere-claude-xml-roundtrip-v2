@@ -1,0 +1,89 @@
+{
+  "_instructions": "This is a blank skill template. Fill in each section to match your personal editing style. Delete _instructions fields when done. Save as a new filename like 'my-style.json'.",
+
+  "name": "custom",
+  "version": "1.0.0",
+  "description": "DESCRIBE WHAT THIS SKILL IS FOR — e.g. 'Corporate talking-head videos for B2B clients'",
+
+  "style": {
+    "type": "ENTER TYPE — e.g. corporate, travel, sports, real-estate, news, etc.",
+    "tone": "DESCRIBE TONE — e.g. professional and clear, energetic, warm and personal",
+    "philosophy": "DESCRIBE YOUR EDITING PHILOSOPHY — e.g. 'Less is more. Every clip must earn its place.'"
+  },
+
+  "pacing": {
+    "_instructions": "Set your preferred clip durations and rhythm rules",
+    "preferredClipDurationSeconds": 5,
+    "maxClipDurationSeconds": 20,
+    "minimumClipDurationSeconds": 1.5,
+    "breathingRoom": true,
+    "preferLongTakes": false,
+    "musicDriven": false,
+    "beatSynced": false,
+    "notes": "ADD ANY PACING NOTES — e.g. 'Speed up in the last third to build energy'"
+  },
+
+  "transitions": {
+    "_instructions": "Define what transitions are allowed, preferred, and forbidden",
+    "preferredType": "cut",
+    "allowedTypes": ["cut", "dissolve"],
+    "dissolveUsage": "WHEN TO USE DISSOLVE — e.g. 'Only for time-lapse or scene changes'",
+    "avoidTypes": ["wipe", "glitch"],
+    "durationFrames": {
+      "dissolve": 12,
+      "fade": 24
+    },
+    "notes": "ADD TRANSITION NOTES"
+  },
+
+  "audio": {
+    "_instructions": "Define how audio should be handled — what's primary, what volumes, what rules",
+    "primaryAudio": "CHOOSE: dialogue | music | voiceover | natural-sound",
+    "musicVolume": -12,
+    "dialogueVolume": 0,
+    "naturalSoundVolume": -6,
+    "musicDucksUnderDialogue": true,
+    "notes": "ADD AUDIO NOTES — e.g. 'Always keep ambient room tone between cuts'"
+  },
+
+  "naming": {
+    "_instructions": "Define naming conventions for markers, sections, and exports",
+    "markerPrefix": "ENTER PREFIX — e.g. CORP, TRAVEL, SPORT",
+    "sections": ["Intro", "Main", "Outro"],
+    "exportPrefix": "ENTER EXPORT PREFIX — e.g. CLIENT_v",
+    "notes": "ADD NAMING NOTES"
+  },
+
+  "workflow": {
+    "_instructions": "Define the ORDER OF OPERATIONS Claude should follow when editing",
+    "steps": [
+      "1. Read timeline and project bin",
+      "2. DESCRIBE STEP 2 — e.g. Identify primary footage vs B-roll",
+      "3. DESCRIBE STEP 3 — e.g. Build rough assembly of primary footage",
+      "4. DESCRIBE STEP 4 — e.g. Layer B-roll over primary",
+      "5. DESCRIBE STEP 5 — e.g. Review pacing and tighten cuts",
+      "6. DESCRIBE STEP 6 — e.g. Add markers for client review"
+    ]
+  },
+
+  "avoid": [
+    "LIST THINGS CLAUDE SHOULD NEVER DO — e.g. Jump cuts within the same angle",
+    "LIST MORE THINGS TO AVOID",
+    "LIST MORE THINGS TO AVOID"
+  ],
+
+  "prompts": {
+    "_instructions": "Write the system instructions Claude will follow when this skill is loaded. Be specific and detailed — the more you tell Claude about your preferences, the better it will perform.",
+    "systemInstructions": "WRITE YOUR SYSTEM INSTRUCTIONS HERE. Example: 'You are editing corporate training videos for a Fortune 500 client. The tone is professional and clear. Every clip must serve the message. Cut ruthlessly — if a clip doesn't add information or energy, remove it. Talking head footage is primary. B-roll illustrates key concepts. No music under dialogue. Clean, confident cuts only.'",
+    "assemblyPrompt": "WRITE A DEFAULT ASSEMBLY PROMPT — what should Claude do when you say 'build me a rough cut'?",
+    "notes": "ADD ANY ADDITIONAL NOTES OR INSTRUCTIONS"
+  },
+
+  "custom": {
+    "_instructions": "Add any additional custom fields specific to your workflow below",
+    "clientName": "",
+    "projectCode": "",
+    "deliverables": [],
+    "notes": ""
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "name": "social-media",
+  "version": "1.0.0",
+  "description": "Optimized for Instagram Reels, TikTok, YouTube Shorts, and Facebook video. Vertical-first, hook-driven, high retention. Designed to stop the scroll in the first 2 seconds.",
+
+  "style": {
+    "type": "social-media",
+    "tone": "punchy, direct, attention-grabbing, platform-native",
+    "philosophy": "You have 2 seconds to earn the next 2 seconds. The hook is everything. Every clip must add value or be cut."
+  },
+
+  "format": {
+    "aspectRatio": "9:16",
+    "targetDurationSeconds": 30,
+    "maxDurationSeconds": 60,
+    "minimumDurationSeconds": 15,
+    "captionsRequired": true,
+    "captionStyle": "bold-center",
+    "hookInFirstSeconds": 2,
+    "notes": "Adjust targetDurationSeconds to match the specific platform's sweet spot. TikTok: 15-30s. Reels: 30-60s. Shorts: 60s max."
+  },
+
+  "pacing": {
+    "preferredClipDurationSeconds": 2,
+    "maxClipDurationSeconds": 5,
+    "minimumClipDurationSeconds": 0.5,
+    "breathingRoom": false,
+    "hookDrivenOpening": true,
+    "valueDenseMiddle": true,
+    "callToActionEnd": true,
+    "notes": "Never waste a frame. Front-load the most interesting or surprising moment."
+  },
+
+  "transitions": {
+    "preferredType": "cut",
+    "allowedTypes": ["cut", "smash-cut", "match-cut", "j-cut", "l-cut"],
+    "dissolveUsage": "Almost never — feels slow on social platforms",
+    "avoidTypes": ["dissolve", "wipe", "standard-transitions"],
+    "notes": "Hard cuts only. Match cuts add visual intelligence. J-cuts and L-cuts make audio feel seamless."
+  },
+
+  "audio": {
+    "primaryAudio": "music-or-voiceover",
+    "musicVolume": -3,
+    "voiceoverVolume": 0,
+    "naturalSoundHits": true,
+    "captionsTrack": true,
+    "trendingAudioNote": "Use trending audio from the platform when available for algorithmic boost",
+    "notes": "Audio must work WITH or WITHOUT sound since 85% of social video is watched muted. Captions are essential."
+  },
+
+  "naming": {
+    "markerPrefix": "SOCIAL",
+    "sections": ["Hook", "Value", "CTA"],
+    "platformVariants": ["REEL", "TIKTOK", "SHORT"],
+    "exportPrefix": "SOCIAL_v",
+    "notes": "Export multiple variants at different lengths for different platforms if needed."
+  },
+
+  "workflow": {
+    "steps": [
+      "1. Read timeline and project bin — identify all available clips",
+      "2. Find the single most engaging/surprising moment — this becomes the HOOK (first 2s)",
+      "3. Build the Hook section (0-3s) — must stop the scroll immediately",
+      "4. Build the Value section (3s-end minus 3s) — deliver the content/story efficiently",
+      "5. Build the CTA section (last 3s) — follow, share, comment, or direct action",
+      "6. Check total duration is within target range",
+      "7. Verify captions cover all speech",
+      "8. Add markers for Hook / Value / CTA sections"
+    ],
+    "hookFirst": true,
+    "captionsRequired": true,
+    "durationCheck": true
+  },
+
+  "avoid": [
+    "Slow intros — never start with a title card or logo",
+    "Any clip where nothing is happening",
+    "Pacing that mirrors traditional long-form video",
+    "Ending without a call to action",
+    "Footage with distracting background or poor lighting unless it is the point",
+    "Music that is too slow for the platform energy"
+  ],
+
+  "prompts": {
+    "systemInstructions": "You are a social media video editor specialized in short-form content for Instagram Reels, TikTok, and YouTube Shorts. Hook drives everything. Find the most engaging moment in the footage and put it first. Every clip must earn its place. The video must work with sound off — assume captions will be added. Keep it tight, punchy, and direct. End with a clear call to action.",
+    "assemblyPrompt": "Read the timeline and project media. Identify the most engaging moment in the available footage. Build a short-form edit with: a 2-3 second scroll-stopping hook, a value-dense middle section, and a clear call to action at the end. Total duration should target 30-45 seconds.",
+    "notes": "Adjust targetDurationSeconds and hookInFirstSeconds based on current platform algorithm preferences."
+  }
+}

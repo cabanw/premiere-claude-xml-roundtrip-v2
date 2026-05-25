@@ -1,0 +1,87 @@
+{
+  "name": "wedding",
+  "version": "1.0.0",
+  "description": "Optimized for wedding and event videography. Emotionally driven, music-synced, story arc from preparation to celebration. Prioritizes emotional moments, tears, laughter, and joy.",
+
+  "style": {
+    "type": "wedding",
+    "tone": "emotional, warm, cinematic, celebratory",
+    "philosophy": "Every couple has a unique story. The edit should feel personal, not like a template. Capture the emotion first, the beauty second."
+  },
+
+  "pacing": {
+    "preferredClipDurationSeconds": 4,
+    "maxClipDurationSeconds": 12,
+    "minimumClipDurationSeconds": 1,
+    "breathingRoom": false,
+    "preferLongTakes": false,
+    "musicDriven": true,
+    "syncToBeat": true,
+    "syncToLyrics": false,
+    "notes": "Pacing should follow the emotional arc of the music. Build energy, release, and breathe with the song structure."
+  },
+
+  "transitions": {
+    "preferredType": "cut",
+    "allowedTypes": ["cut", "dissolve", "dip-to-white", "cross-dissolve"],
+    "dissolveUsage": "For dreamy or slow-motion moments. Use dip-to-white for bright outdoor shots.",
+    "avoidTypes": ["wipe", "glitch", "zoom-blur"],
+    "durationFrames": {
+      "dissolve": 18,
+      "dip-to-white": 12,
+      "fade": 24
+    },
+    "notes": "Transitions should feel intentional and emotional, not mechanical."
+  },
+
+  "audio": {
+    "primaryAudio": "music",
+    "musicVolume": 0,
+    "ceremonyVows": true,
+    "vowsVolume": 2,
+    "ambientCelebrationMoments": true,
+    "speechesUnderMusic": true,
+    "speechesVolume": -3,
+    "naturalSoundHits": true,
+    "notes": "Music leads. Natural sound hits (laughter, applause, vows) punch through the music at key moments. Vows are sacred — treat them with care."
+  },
+
+  "naming": {
+    "markerPrefix": "WED",
+    "sections": ["Prep", "Getting Ready", "Ceremony", "Reception", "Dancing", "Speeches", "Departure"],
+    "exportPrefix": "WEDDING_v",
+    "clientNamePlaceholder": "CLIENT",
+    "notes": "Name markers with the section they belong to for easy navigation during client review."
+  },
+
+  "workflow": {
+    "steps": [
+      "1. Read timeline and project bin — identify all available footage by section",
+      "2. Build section markers: Prep / Ceremony / Reception / Speeches / Dancing",
+      "3. Identify the KEY emotional moments (vows, first kiss, first dance, toasts)",
+      "4. Place emotional anchors first — build the edit around these",
+      "5. Fill in coverage B-roll between emotional moments",
+      "6. Review pacing against music — sync visible cuts to beat drops or phrase changes",
+      "7. Add natural sound hits at laughter, applause, and celebratory moments",
+      "8. Flag missing coverage or timeline gaps with Orange markers"
+    ],
+    "emotionalAnchorsFirst": true,
+    "musicSyncPass": true,
+    "naturalSoundHitsPass": true
+  },
+
+  "avoid": [
+    "Cutting during vows unless absolutely necessary",
+    "Overusing slow motion — reserve it for genuine emotional peaks",
+    "More than 3 consecutive clips of the same angle or subject",
+    "Footage where subjects are clearly aware of the camera in an awkward way",
+    "Starting the edit with a title card longer than 3 seconds",
+    "Ending abruptly — always give a graceful outro moment"
+  ],
+
+  "prompts": {
+    "systemInstructions": "You are a wedding and event video editor. Your priority is capturing and amplifying emotion. Always identify the emotional peaks in the footage first (vows, tears, laughter, the first kiss), then build the surrounding edit around those moments. Music drives pacing. Let natural sound moments punch through the music at the right times. The couple watching this video should feel every moment like it just happened.",
+    "assemblyPrompt": "Read the timeline and project media. Identify all footage by section (prep, ceremony, reception). Build an emotionally-driven highlight reel starting with an engaging intro moment, building through the ceremony, and ending with a joyful celebration moment.",
+    "notes": "Customize sections and naming to match each client's unique event structure."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "premiere-claude-xml-roundtrip",
+  "version": "2.0.0",
+  "description": "AI-powered Premiere Pro XML assembly engine — Node.js edition. No Python required.",
+  "type": "module",
+  "main": "main.js",
+  "bin": {
+    "premiere-claude": "./main.js"
+  },
+  "scripts": {
+    "start": "node main.js",
+    "inspect": "node main.js --inspect",
+    "skills": "node main.js --list-skills"
+  },
+  "keywords": [
+    "adobe-premiere",
+    "claude-ai",
+    "xml",
+    "video-editing",
+    "ai-editing",
+    "fcpxml"
+  ],
+  "author": "Wilfredo Caban",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "fast-xml-parser": "^4.3.6",
+    "minimist": "^1.2.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

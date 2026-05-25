@@ -1,0 +1,92 @@
+{
+  "name": "photo-slideshow",
+  "version": "1.0.0",
+  "description": "Optimized for photo slideshows, galleries, and still-image montages. Handles timing, pacing, and transitions for still images. Works with both videos and stills mixed together.",
+
+  "style": {
+    "type": "photo-slideshow",
+    "tone": "elegant, measured, gallery-quality",
+    "philosophy": "Each photo deserves its moment. Timing should be generous enough to appreciate the image but tight enough to maintain momentum. Transitions should serve the mood of the imagery."
+  },
+
+  "pacing": {
+    "defaultPhotoDurationSeconds": 4,
+    "minPhotoDurationSeconds": 2,
+    "maxPhotoDurationSeconds": 8,
+    "videoClipMaxSeconds": 15,
+    "breathingRoom": true,
+    "musicDriven": true,
+    "notes": "Adjust defaultPhotoDurationSeconds to match the number of photos and target duration. Music-driven pacing means cuts land on musical phrases, not just beats."
+  },
+
+  "transitions": {
+    "preferredType": "dissolve",
+    "allowedTypes": ["dissolve", "cut", "dip-to-black", "dip-to-white"],
+    "dissolveUsage": "Default for most photo-to-photo transitions",
+    "durationFrames": {
+      "dissolve": 24,
+      "dip-to-black": 12,
+      "dip-to-white": 12,
+      "cut": 0
+    },
+    "avoidTypes": ["wipe", "glitch", "spin", "zoom-blur"],
+    "notes": "Dissolves are natural and elegant for photo slideshows. Use dip-to-white for bright/outdoor sets. Use hard cuts only for intentional rhythm at strong musical moments."
+  },
+
+  "audio": {
+    "primaryAudio": "music",
+    "musicVolume": 0,
+    "naturalSoundFromVideo": true,
+    "voiceoverSupported": true,
+    "voiceoverVolume": 2,
+    "notes": "Music is the backbone. If mixing photos and video clips, duck music slightly under video audio."
+  },
+
+  "naming": {
+    "markerPrefix": "SLIDE",
+    "sections": ["Opener", "Gallery", "Highlight", "Closer"],
+    "exportPrefix": "SLIDESHOW_v",
+    "notes": "Mark section changes clearly for easy navigation."
+  },
+
+  "imageHandling": {
+    "enableKenBurns": true,
+    "kenBurnsStyle": "subtle",
+    "cropMode": "fill",
+    "verticalPhotoHandling": "pillarbox-or-crop",
+    "groupSimilarShots": true,
+    "avoidConsecutiveSameLocation": true,
+    "notes": "Ken Burns (slow pan/zoom on stills) adds life to static photos. Avoid harsh zooms — keep movement subtle. Group photos by location or event for narrative flow."
+  },
+
+  "workflow": {
+    "steps": [
+      "1. Read timeline and project bin — identify all photos vs video clips",
+      "2. Calculate target duration per photo based on total content and target length",
+      "3. Group photos by location, event, or visual theme",
+      "4. Build photo sequence — vary vertical and horizontal compositions",
+      "5. Insert video clips at key moments for added energy",
+      "6. Set consistent duration for each photo (defaultPhotoDurationSeconds)",
+      "7. Add section markers: Opener / Gallery / Highlight / Closer",
+      "8. Flag any consecutive same-angle or same-subject photos with Orange markers"
+    ],
+    "groupByTheme": true,
+    "consistentTiming": true,
+    "varietyCheck": true
+  },
+
+  "avoid": [
+    "Consecutive portrait-orientation photos without visual relief",
+    "Photo durations shorter than 2 seconds — images need time to read",
+    "Photo durations longer than 8 seconds unless intentionally contemplative",
+    "Harsh zoom transitions between photos",
+    "Multiple consecutive photos of the same subject from the same angle",
+    "Ending the slideshow abruptly — always close with a strong final image and a graceful fade"
+  ],
+
+  "prompts": {
+    "systemInstructions": "You are editing a photo slideshow or gallery presentation. Your job is to arrange photos and video clips into a cohesive, beautifully paced sequence. Identify still images (is_image: true) and video clips separately. Calculate a consistent duration for each photo based on total clip count and target runtime. Group visually or thematically similar content. Vary composition — alternate wide shots with detail shots. Use video clips as energy breaks in a photo-heavy sequence. Every slideshow needs a strong opener, a varied middle, and a graceful close.",
+    "assemblyPrompt": "Read the timeline and project media. Identify all photos and video clips. Calculate a timing plan based on content count and a 2-3 minute target duration. Build a paced slideshow with section markers. Flag any pacing issues or visual monotony with markers.",
+    "notes": "Adjust defaultPhotoDurationSeconds based on the total number of photos and your target final duration. For 60 photos at 3 minutes: ~3 seconds each."
+  }
+}
